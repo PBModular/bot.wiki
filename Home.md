@@ -1,5 +1,5 @@
 ## Documentation
 
-[Russian docs](https://pbmodular-docs.gitbook.io/ru-docs/)
+[Russian docs](https://pbmodular.github.io/wiki/ru/)
 
-[English docs](https://pbmodular-docs.gitbook.io/eng-docs/)
+[English docs](https://pbmodular.github.io/wiki/)
